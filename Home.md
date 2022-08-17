@@ -9,3 +9,8 @@ O CONTA[AI] é um sistema que foi descoberto quando o [autor](https://github.com
     - O remetente da transação;
     - O comprovante da transação.
 - Concluiu que esse processo poderia ser mais fácil se fosse feito desde o momento em que a primeira transação fosse registrada.
+
+Então, formulou o seguinte questionamento:
+> Será que um sistema que automatizasse esse processo ajudaria pequenos comerciantes?
+
+Assim nasceu a ideia do sistema. Neste momento, o autor está criando um MVP.
