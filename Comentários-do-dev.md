@@ -5,10 +5,10 @@ Para fazer um POST e criar um relatório na API, use o seguinte corpo de requisi
 ```json
 {
     "descricao": "POST request test made by hand",
-    "data": "2023-02-15"
+    "data": "2023-02-15",
     "movimentacoes": [
         1,
-        2
+        2,
         3
     ]
 }
